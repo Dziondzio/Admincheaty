@@ -1,0 +1,12 @@
+C:\Users\konra\zgnpluigins\zch\obj\Debug\net8.0\AdminCheats.csproj.AssemblyReference.cache
+C:\Users\konra\zgnpluigins\zch\obj\Debug\net8.0\AdminCheats.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\konra\zgnpluigins\zch\obj\Debug\net8.0\AdminCheats.AssemblyInfoInputs.cache
+C:\Users\konra\zgnpluigins\zch\obj\Debug\net8.0\AdminCheats.AssemblyInfo.cs
+C:\Users\konra\zgnpluigins\zch\obj\Debug\net8.0\AdminCheats.csproj.CoreCompileInputs.cache
+C:\Users\konra\zgnpluigins\zch\bin\Debug\net8.0\AdminCheats.deps.json
+C:\Users\konra\zgnpluigins\zch\bin\Debug\net8.0\AdminCheats.dll
+C:\Users\konra\zgnpluigins\zch\bin\Debug\net8.0\AdminCheats.pdb
+C:\Users\konra\zgnpluigins\zch\obj\Debug\net8.0\AdminCheats.dll
+C:\Users\konra\zgnpluigins\zch\obj\Debug\net8.0\refint\AdminCheats.dll
+C:\Users\konra\zgnpluigins\zch\obj\Debug\net8.0\AdminCheats.pdb
+C:\Users\konra\zgnpluigins\zch\obj\Debug\net8.0\ref\AdminCheats.dll
